@@ -1,0 +1,50 @@
+/* css/style.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Tailwind colors & animations */
+:root {
+    --tw-color-primary: #0A5C36;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes scroll {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(8px); }
+    100% { transform: translateY(0); }
+}
+
+.animate-scroll {
+    animation: scroll 1.5s infinite;
+}
+
+/* Smooth section reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile menu slide */
+#mobile-menu {
+    animation: slideDown 0.4s ease forwards;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Healing Point - Shule na Kizazi Bora Initiative. Tunawasaidia watoto walioacha shule warudi na kufaulu katika mazingira rafiki.">
+    <title>Healing Point - Kizazi Bora Initiative</title>
+    <!-- Tailwind CSS CDN (makes responsive design and animations super easy) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans antialiased">
+    <!-- NAVBAR -->
+    <nav class="bg-[#0A5C36] text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-[#FFCC00] rounded-full flex items-center justify-center text-[#0A5C36] text-2xl font-bold">HP</div>
+                    <div>
+                        <span class="text-2xl font-bold tracking-tight">Healing Point</span>
+                        <p class="text-xs -mt-1 text-[#FFCC00]">Kizazi Bora Initiative</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8 text-lg">
+                    <a href="index.html" class="hover:text-[#FFCC00] transition-colors">Nyumbani</a>
+                    <a href="#kuhusu" class="hover:text-[#FFCC00] transition-colors">Kuhusu Sisi</a>
+                    <a href="#shughuli" class="hover:text-[#FFCC00] transition-colors">Shughuli Zetu</a>
+                    <a href="#ushuhuda" class="hover:text-[#FFCC00] transition-colors">Ushuhuda</a>
+                    <a href="#galari" class="hover:text-[#FFCC00] transition-colors">Galari</a>
+                    <a href="application.html" class="bg-[#FFCC00] text-[#0A5C36] px-6 py-2 rounded-full font-semibold hover:bg-white transition-colors">Omba Maombi</a>
+                    <a href="#mawasiliano" class="hover:text-[#FFCC00] transition-colors">Mawasiliano</a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button id="mobile-menu-btn" class="md:hidden text-3xl focus:outline-none">
+                    ☰
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (smooth slide animation) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0A5C36] border-t border-[#FFCC00]/30">
+            <div class="flex flex-col px-6 py-6 gap-4 text-lg">
+                <a href="index.html" class="hover:text-[#FFCC00]">Nyumbani</a>
+                <a href="#kuhusu" class="hover:text-[#FFCC00]">Kuhusu Sisi</a>
+                <a href="#shughuli" class="hover:text-[#FFCC00]">Shughuli Zetu</a>
+                <a href="#ushuhuda" class="hover:text-[#FFCC00]">Ushuhuda</a>
+                <a href="#galari" class="hover:text-[#FFCC00]">Galari</a>
+                <a href="application.html" class="bg-[#FFCC00] text-[#0A5C36] px-6 py-3 rounded-2xl text-center font-semibold">Omba Maombi</a>
+                <a href="#mawasiliano" class="hover:text-[#FFCC00]">Mawasiliano</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://picsum.photos/id/1015/2000/1200" alt="Watoto wa shule ya msingi na sekondari Tanzania" class="absolute inset-0 w-full h-full object-cover brightness-75">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/30 to-[#0A5C36]/70"></div>
+        
+        <div class="relative max-w-4xl mx-auto text-center px-6 z-10">
+            <h1 class="text-5xl md:text-7xl font-bold text-white leading-none animate-fade-in">
+                Karibu Healing Point
+            </h1>
+            <p class="text-[#FFCC00] text-2xl md:text-4xl mt-3 font-light">Kizazi Bora Initiative</p>
+            <p class="mt-6 max-w-2xl mx-auto text-white text-xl md:text-2xl">
+                Tunawasaidia watoto walioacha shule warudi na kufaulu.<br>
+                Mazingira rafiki kwa watoto wenye mahitaji maalum.
+            </p>
+            <div class="mt-10 flex flex-wrap gap-4 justify-center">
+                <a href="application.html" 
+                   class="bg-[#FFCC00] hover:bg-white text-[#0A5C36] px-10 py-4 rounded-3xl text-xl font-semibold transition-all duration-300 hover:scale-105 shadow-lg">
+                    Omba Maombi Sasa
+                </a>
+                <a href="#shughuli" 
+                   class="border-2 border-white text-white px-10 py-4 rounded-3xl text-xl font-semibold hover:bg-white hover:text-[#0A5C36] transition-all duration-300">
+                    Tazama Shughuli Zetu
+                </a>
+            </div>
+            <p class="mt-8 text-white/90 text-sm flex items-center justify-center gap-2">
+                📍 P.O. Box 557, Mbozi, Songwe, Tanzania
+            </p>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-white rounded-3xl flex justify-center pt-2">
+                <div class="w-1 h-3 bg-white rounded-full animate-scroll"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- KUHUSU SISI -->
+    <section id="kuhusu" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-7">
+                    <h2 class="text-4xl font-bold text-[#0A5C36]">Kuhusu Healing Point</h2>
+                    <p class="mt-6 text-lg leading-relaxed text-gray-700">
+                        Healing Point ni shule na mradi wa <strong>Healing Point _KIZAZIBORA INITIATIVE</strong>. 
+                        Tunafanya kazi katika Mbozi, Songwe ili kuwapa msaada na ushauri watoto walioacha shule warudi na kuendelea na masomo yao.
+                    </p>
+                    <p class="mt-4 text-lg leading-relaxed text-gray-700">
+                        Tayari tuna ushuhuda mwingi wa watoto ambao wamerudi shuleni na kufaulu vizuri. 
+                        Pia tunahamasisha na kuwawezesha watoto wenye mahitaji maalum kusoma katika mazingira rafiki na salama.
+                    </p>
+                    <div class="mt-8 flex gap-4">
+                        <div class="bg-[#FFCC00]/10 p-6 rounded-3xl flex-1">
+                            <div class="text-5xl">📚</div>
+                            <p class="font-semibold mt-3">Shule ya Msingi & Sekondari</p>
+                        </div>
+                        <div class="bg-[#0A5C36]/10 p-6 rounded-3xl flex-1">
+                            <div class="text-5xl">❤️</div>
+                            <p class="font-semibold mt-3">Msaada wa Kiroho na Kiakili</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-5">
+                    <img src="https://picsum.photos/id/1005/800/600" alt="Watoto wa Tanzania wakifunza pamoja" 
+                         class="rounded-3xl shadow-2xl w-full object-cover aspect-video">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHUGHULI ZETU -->
+    <section id="shughuli" class="py-20 bg-[#F8F1E3]">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-[#0A5C36]">Shughuli Zetu</h2>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="text-6xl mb-6">🔄</div>
+                    <h3 class="text-2xl font-semibold">Kuwasaidia watoto walioacha shule</h3>
+                    <p class="mt-4 text-gray-600">Tunawapa ushauri, msaada na motisha ili warudi shuleni na kuendelea na masomo yao.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="text-6xl mb-6">🏆</div>
+                    <h3 class="text-2xl font-semibold">Ushuhuda wa kufaulu</h3>
+                    <p class="mt-4 text-gray-600">Tayari tuna ushuhuda mwingi wa watoto ambao wamerudi na kufaulu vizuri katika mitihani yao.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="text-6xl mb-6">♿</div>
+                    <h3 class="text-2xl font-semibold">Watoto wenye mahitaji maalum</h3>
+                    <p class="mt-4 text-gray-600">Tunahamasisha na kuwapa mazingira rafiki ili waweze kusoma na kushiriki kikamilifu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- USHUHUDA -->
+    <section id="ushuhuda" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-[#0A5C36]">Ushuhuda Wetu</h2>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-[#F8F1E3] p-8 rounded-3xl">
+                    <p class="italic">"Nilirudi shuleni baada ya miaka miwili. Sasa nina darasa la sita na ninafaulu vizuri sana. Asante Healing Point!"</p>
+                    <p class="mt-6 font-semibold">— Amina, Darasa la 6</p>
+                </div>
+                <div class="bg-[#F8F1E3] p-8 rounded-3xl">
+                    <p class="italic">"Nilisoma tena na kufaulu mtihani wa kidato cha nne. Shukrani kwa ushauri na msaada wa Kizazi Bora Initiative."</p>
+                    <p class="mt-6 font-semibold">— Juma, Kidato cha 4</p>
+                </div>
+                <div class="bg-[#F8F1E3] p-8 rounded-3xl">
+                    <p class="italic">"Mazingira yao yanafaa sana kwa watoto wenye mahitaji maalum. Nimepata marafiki wengi na ninaendelea vizuri."</p>
+                    <p class="mt-6 font-semibold">— Fatuma, Darasa la 7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALARI -->
+    <section id="galari" class="py-20 bg-[#0A5C36] text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Galari ya Shule Yetu</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Image 1 -->
+                <div class="group relative overflow-hidden rounded-3xl">
+                    <img src="https://picsum.photos/id/1015/800/600" alt="Watoto wa shule ya msingi Tanzania" 
+                         class="w-full aspect-square object-cover transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                        <p class="text-sm">Watoto wa shule ya msingi wakicheza</p>
+                    </div>
+                </div>
+                <!-- Image 2 -->
+                <div class="group relative overflow-hidden rounded-3xl">
+                    <img src="https://picsum.photos/id/1005/800/600" alt="Wanafunzi wa sekondari Tanzania" 
+                         class="w-full aspect-square object-cover transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                        <p class="text-sm">Wanafunzi wa sekondari wakifunza</p>
+                    </div>
+                </div>
+                <!-- Image 3 -->
+                <div class="group relative overflow-hidden rounded-3xl">
+                    <img src="https://picsum.photos/id/133/800/600" alt="Watoto wa Tanzania katika darasa" 
+                         class="w-full aspect-square object-cover transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                        <p class="text-sm">Darasa la pamoja</p>
+                    </div>
+                </div>
+                <!-- Image 4 -->
+                <div class="group relative overflow-hidden rounded-3xl">
+                    <img src="https://picsum.photos/id/201/800/600" alt="Watoto wenye furaha Tanzania" 
+                         class="w-full aspect-square object-cover transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                        <p class="text-sm">Furaha ya kujifunza</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAWASILIANO -->
+    <section id="mawasiliano" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold text-[#0A5C36]">Wasiliana Nasi</h2>
+                    <p class="mt-6 text-lg">Tuko tayari kukusaidia. Tuma maombi au swali lako.</p>
+                    
+                    <div class="mt-10 space-y-6">
+                        <div class="flex gap-4">
+                            <span class="text-3xl">📧</span>
+                            <div>
+                                <p class="font-semibold">Barua pepe</p>
+                                <a href="mailto:ruthmanongi@gmail.com" class="text-[#0A5C36] hover:underline">ruthmanongi@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <span class="text-3xl">📬</span>
+                            <div>
+                                <p class="font-semibold">Anwani</p>
+                                <p>P.O. Box 557<br>Mbozi, Songwe<br>Tanzania</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <span class="text-3xl">🏢</span>
+                            <div>
+                                <p class="font-semibold">Healing Point _KIZAZIBORA INITIATIVE</p>
+                                <p>Same P.O. Box 557, Mbozi, Songwe</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-[#F8F1E3] p-8 rounded-3xl">
+                    <p class="text-center text-xl font-light">“Kizazi bora kinatoka hapa Healing Point”</p>
+                    <p class="text-center mt-8 text-[#0A5C36] font-medium">— Ruth Manongi, Mkurugenzi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0A5C36] text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex justify-center mb-6">
+                <div class="w-12 h-12 bg-[#FFCC00] rounded-full flex items-center justify-center text-4xl">HP</div>
+            </div>
+            <p class="text-[#FFCC00]">Healing Point • Kizazi Bora Initiative</p>
+            <p class="mt-2 text-sm opacity-75">P.O. Box 557, Mbozi, Songwe • Tanzania</p>
+            <p class="mt-8 text-xs opacity-60">©️ 2026 Healing Point. Wote haki zimehifadhiwa.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
